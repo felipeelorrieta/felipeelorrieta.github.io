@@ -2,7 +2,7 @@
 
 | Suscriptores en YouTube | Vistas de los episodios | Episodios |
 |:---:|:---:|:---:|
-| **129** | **2.791** | **6** |
+| **129** | **2.800** | **6** |
 
 ### Estadísticas por episodio
 
@@ -10,9 +10,9 @@
 |:---|---:|---:|---:|
 | [EP.06 Abriendo la Ciencia – Parsimonia del caos Vodcast](https://www.youtube.com/watch?v=abfomyOt8ME) | 230 | 12 | 2 |
 | [EP.05 Tecnología y Emprendimiento – Parsimonia del caos Vodcast](https://www.youtube.com/watch?v=o2ifIkfmCKo) | 350 | 22 | 1 |
-| [EP.04 Perspectiva Crítica – Parsimonia del caos Vodcast](https://www.youtube.com/watch?v=U10z2XTchTc) | 398 | 22 | 2 |
-| [EP.03 Consultoría Estadística – Parsimonia del caos Vodcast](https://www.youtube.com/watch?v=mTe-_q4lyec) | 854 | 60 | 8 |
-| [EP.02 Educación Estadística – Parsimonia del caos Vodcast](https://www.youtube.com/watch?v=75XhvwQA6RQ) | 329 | 30 | 1 |
+| [EP.04 Perspectiva Crítica – Parsimonia del caos Vodcast](https://www.youtube.com/watch?v=U10z2XTchTc) | 400 | 22 | 2 |
+| [EP.03 Consultoría Estadística – Parsimonia del caos Vodcast](https://www.youtube.com/watch?v=mTe-_q4lyec) | 859 | 61 | 8 |
+| [EP.02 Educación Estadística – Parsimonia del caos Vodcast](https://www.youtube.com/watch?v=75XhvwQA6RQ) | 331 | 30 | 1 |
 | [EP.01 La Bioestadística – Parsimonia del caos Vodcast](https://www.youtube.com/watch?v=UnpYBFj6IBg) | 630 | 51 | 2 |
 
-*Actualizado: 2026-12-02 08:03 UTC. Las cifras de suscriptores pueden estar redondeadas por YouTube.*
+*Actualizado: 2026-12-03 12:41 UTC. Las cifras de suscriptores pueden estar redondeadas por YouTube.*
