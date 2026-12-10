@@ -1,13 +1,13 @@
 {
   "subscribers": 131,
-  "views": 2831,
+  "views": 2835,
   "episodes": 6,
   "episode_stats": [
     {
       "title": "EP.06 Abriendo la Ciencia | Parsimonia del caos Vodcast",
       "number": 6,
       "video_id": "abfomyOt8ME",
-      "views": 237,
+      "views": 238,
       "likes": 12,
       "comments": 2
     },
@@ -23,7 +23,7 @@
       "title": "EP.04 Perspectiva Crítica | Parsimonia del caos Vodcast",
       "number": 4,
       "video_id": "U10z2XTchTc",
-      "views": 404,
+      "views": 405,
       "likes": 22,
       "comments": 2
     },
@@ -31,7 +31,7 @@
       "title": "EP.03 Consultoría Estadística | Parsimonia del caos Vodcast",
       "number": 3,
       "video_id": "mTe-_q4lyec",
-      "views": 872,
+      "views": 874,
       "likes": 62,
       "comments": 8
     },
@@ -52,5 +52,5 @@
       "comments": 2
     }
   ],
-  "updated_utc": "2026-12-08 21:58 UTC"
+  "updated_utc": "2026-12-10 00:57 UTC"
 }
