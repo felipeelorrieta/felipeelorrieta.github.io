@@ -1,6 +1,6 @@
 {
-  "subscribers": 131,
-  "views": 2848,
+  "subscribers": 134,
+  "views": 2849,
   "episodes": 6,
   "episode_stats": [
     {
@@ -8,7 +8,7 @@
       "number": 6,
       "video_id": "abfomyOt8ME",
       "views": 241,
-      "likes": 12,
+      "likes": 13,
       "comments": 2
     },
     {
@@ -23,7 +23,7 @@
       "title": "EP.04 Perspectiva Crítica | Parsimonia del caos Vodcast",
       "number": 4,
       "video_id": "U10z2XTchTc",
-      "views": 408,
+      "views": 409,
       "likes": 22,
       "comments": 2
     },
@@ -52,5 +52,5 @@
       "comments": 2
     }
   ],
-  "updated_utc": "2026-12-16 19:56 UTC"
+  "updated_utc": "2026-12-17 16:39 UTC"
 }
