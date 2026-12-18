@@ -1,21 +1,21 @@
 {
-  "subscribers": 134,
-  "views": 2849,
+  "subscribers": 150,
+  "views": 2929,
   "episodes": 6,
   "episode_stats": [
     {
       "title": "EP.06 Abriendo la Ciencia | Parsimonia del caos Vodcast",
       "number": 6,
       "video_id": "abfomyOt8ME",
-      "views": 241,
-      "likes": 13,
+      "views": 301,
+      "likes": 20,
       "comments": 2
     },
     {
       "title": "EP.05 Tecnología y Emprendimiento | Parsimonia del caos Vodcast",
       "number": 5,
       "video_id": "o2ifIkfmCKo",
-      "views": 351,
+      "views": 352,
       "likes": 22,
       "comments": 1
     },
@@ -23,15 +23,15 @@
       "title": "EP.04 Perspectiva Crítica | Parsimonia del caos Vodcast",
       "number": 4,
       "video_id": "U10z2XTchTc",
-      "views": 409,
-      "likes": 22,
+      "views": 413,
+      "likes": 23,
       "comments": 2
     },
     {
       "title": "EP.03 Consultoría Estadística | Parsimonia del caos Vodcast",
       "number": 3,
       "video_id": "mTe-_q4lyec",
-      "views": 879,
+      "views": 882,
       "likes": 62,
       "comments": 8
     },
@@ -39,7 +39,7 @@
       "title": "EP.02 Educación Estadística | Parsimonia del caos Vodcast",
       "number": 2,
       "video_id": "75XhvwQA6RQ",
-      "views": 335,
+      "views": 340,
       "likes": 30,
       "comments": 1
     },
@@ -47,10 +47,10 @@
       "title": "EP.01 La Bioestadística | Parsimonia del caos Vodcast",
       "number": 1,
       "video_id": "UnpYBFj6IBg",
-      "views": 634,
+      "views": 641,
       "likes": 51,
       "comments": 2
     }
   ],
-  "updated_utc": "2026-12-17 16:39 UTC"
+  "updated_utc": "2026-12-18 16:19 UTC"
 }
