@@ -1,6 +1,6 @@
 {
   "subscribers": 159,
-  "views": 3000,
+  "views": 3002,
   "episodes": 6,
   "episode_stats": [
     {
@@ -8,7 +8,7 @@
       "number": 6,
       "video_id": "abfomyOt8ME",
       "views": 343,
-      "likes": 22,
+      "likes": 23,
       "comments": 2
     },
     {
@@ -31,8 +31,8 @@
       "title": "EP.03 Consultoría Estadística | Parsimonia del caos Vodcast",
       "number": 3,
       "video_id": "mTe-_q4lyec",
-      "views": 895,
-      "likes": 62,
+      "views": 897,
+      "likes": 63,
       "comments": 8
     },
     {
@@ -52,5 +52,5 @@
       "comments": 2
     }
   ],
-  "updated_utc": "2026-12-22 17:35 UTC"
+  "updated_utc": "2026-12-23 17:24 UTC"
 }
