@@ -28,6 +28,11 @@ En cada capítulo invitamos a personas de distintos ámbitos para conversar sobr
 <div class="video-grid">
 
 ::: {.video-item}
+[![Ver video](https://img.youtube.com/vi/2gS0OYktv1s/0.jpg)](https://youtu.be/2gS0OYktv1s)
+<p> EP.07 Una vida dedicada a la estadística | Parsimonia del caos Vodcast </p>
+:::
+
+::: {.video-item}
 [![Ver video](https://img.youtube.com/vi/abfomyOt8ME/0.jpg)](https://youtu.be/abfomyOt8ME)
 <p> EP.06 Abriendo la Ciencia | Parsimonia del caos Vodcast </p>
 :::
